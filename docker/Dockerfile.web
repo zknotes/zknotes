@@ -61,7 +61,7 @@ RUN HASHES="$(bun /tmp/csp/extract-csp-script-hashes.ts /app/client/build/index.
     && echo "CSP script hashes: ${HASHES}"
 
 # ── Runtime image ──────────────────────────────────────────────────────────────
-FROM nginx:1.29-alpine@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de
+FROM nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 
 # The web root holds the build output and nothing else: the base image ships its own index.html and
 # 50x.html, and a file that is served but not built is a file no one can verify.
